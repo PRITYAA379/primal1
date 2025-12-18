@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>द प्रायमल ओएस: श्वास - मानवी उत्क्रांतीची गुरुकिल्ली - Landing Page</title>
+    <style>
+    :root {
+  --quantum-bg: #030712;
+  --quantum-accent: #22d3ee;
+  --quantum-purple: #8b5cf6;
+  --quantum-text: #f1f5f9;
+  --quantum-glass: rgba(255, 255, 255, 0.05);
+  --quantum-border: rgba(34, 211, 238, 0.3);
+}
+
+body {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  color: var(--quantum-text);
+  background-color: var(--quantum-bg);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.hero-section {
+  background: radial-gradient(circle at 50% 50%, #1e1b4b 0%, #030712 100%);
+  text-align: center;
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: linear-gradient(var(--quantum-border) 1px, transparent 1px), linear-gradient(90deg, var(--quantum-border) 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, var(--quantum-accent), var(--quantum-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+.hero-img-container {
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, var(--quantum-accent), var(--quantum-purple));
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  display: block;
+}
+
+.cta-button {
+  background: linear-gradient(to right, var(--quantum-accent), var(--quantum-purple));
+  color: white;
+  padding: 18px 45px;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  display: inline-block;
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.4);
+  transition: 0.4s ease;
+  border: none;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.6);
+}
+
+.about-book, .learning-outcomes, .author-bio, .pricing-section {
+  background: var(--quantum-bg);
+  border-bottom: 1px solid var(--quantum-glass);
+}
+
+.price-card, .author-card {
+  background: var(--quantum-glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--quantum-border);
+  border-radius: 20px;
+  padding: 40px;
+  transition: transform 0.3s ease;
+}
+
+.price-card:hover {
+  border-color: var(--quantum-accent);
+  box-shadow: 0 0 20px var(--quantum-glass);
+}
+
+.price-card.featured {
+  background: rgba(139, 92, 246, 0.1);
+  border: 2px solid var(--quantum-purple);
+  position: relative;
+}
+
+.featured-badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--quantum-purple);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.price-button {
+  background: transparent;
+  border: 1px solid var(--quantum-accent);
+  color: var(--quantum-accent);
+  padding: 10px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.price-button:hover {
+  background: var(--quantum-accent);
+  color: #000;
+}
+
+.author-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid var(--quantum-accent);
+  box-shadow: 0 0 15px var(--quantum-accent);
+}
+
+.outcome-list ul li {
+  margin-bottom: 15px;
+  list-style: none;
+  position: relative;
+}
+
+.outcome-list ul li::before {
+  content: "▶";
+  color: var(--quantum-accent);
+  position: absolute;
+  left: -25px;
+}
+
+.d-flex-mobile {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .hero-section h1 { font-size: 2.2rem; }
+  .price-table { flex-direction: column; align-items: center; }
+  .price-card { width: 100%; max-width: 320px; }
+}
+    </style>
+</head>
+<body>
+    <header class="hero-section">
+  <div class="container">
+    <h1 id="lp-title">द प्रायमल ओएस: श्वास - मानवी उत्क्रांतीची गुरुकिल्ली</h1>
+    <p class="tagline" id="lp-tagline">तुमच्या श्वासाने तुमचे आयुष्य बदला आणि तुमच्या सुप्त मेंदूला जागृत करा.</p>
+    <div class="hero-img-container">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Breathwork and Mind" class="hero-img">
+    </div>
+    <br><br>
+    <a href="#pricing" class="cta-button">आत्ताच खरेदी करा</a>
+  </div>
+</header>
+
+<section class="about-book">
+  <div class="container d-flex-mobile">
+    <div class="text-content">
+      <h2>पुस्तकाबद्दल</h2>
+      <p id="lp-benefits">लेखक <span id="lp-author">प्रीतम जगताप</span> यांचे हे पुस्तक तुम्हाला तुमच्या शरीरातील सर्वात शक्तिशाली पण दुर्लक्षित 'अ‍ॅप' - श्वासाची ओळख करून देते. आधुनिक विज्ञानाचा आधार घेऊन, हे पुस्तक तुम्हाला शारीरिक आरोग्य आणि मानसिक शांततेचा नवा मार्ग दाखवते.</p>
+    </div>
+    <div class="img-content">
+       <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deep Breathing" class="content-img">
+    </div>
+  </div>
+</section>
+
+<section class="learning-outcomes">
+  <div class="container">
+    <h2>आपण काय शिकाल?</h2>
+    <div class="outcome-grid">
+      <div class="outcome-list">
+        <ul>
+          <li>खोल श्वास घेण्याचे अचूक तंत्र</li>
+          <li>मेंदूला 'स्विच ऑन' करण्याची पद्धत</li>
+          <li>तणाव आणि रागावर नियंत्रण</li>
+          <li>स्मरणशक्ती आणि एकाग्रतेत वाढ</li>
+          <li>उच्च कार्यक्षमतेसाठी श्वासाचे फॉर्म्युले</li>
+        </ul>
+      </div>
+      <div class="outcome-img">
+        <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mind Science" class="content-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="author-bio">
+  <div class="container">
+    <div class="author-card">
+      <img src="https://replicate.delivery/pbxt/JR9N0E6Z12Y3J8yC8WvQ6k5m2R8A7x9O9b6Z12Y3J8yC8WvQ/output_0.png" alt="लेखक प्रीतम जगताप" class="author-img">
+      <h2>लेखकाबद्दल</h2>
+      <h3 id="lp-author-name">प्रीतम जगताप</h3>
+      <p>प्रीतम जगताप हे आरोग्य आणि मानवी वर्तवणूक क्षेत्रातील तज्ञ आहेत. त्यांनी 'डिजिटल कॉन्फव्हिजन्स'च्या माध्यमातून मानवी क्षमतेच्या विकासासाठी अनेक मार्गदर्शक पुस्तके लिहिली आहेत.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing-section">
+  <div class="container">
+    <h2>तुमचा प्लॅन निवडा</h2>
+    <div class="price-table">
+      <div class="price-card">
+        <h3>बेसिक</h3>
+        <div class="price">₹२९९</div>
+        <p>डिजिटल ई-बुक</p>
+        <button class="price-button">निवडा</button>
+      </div>
+      <div class="price-card featured">
+        <div class="featured-badge">सर्वात लोकप्रिय</div>
+        <h3>प्रीमियम</h3>
+        <div class="price" id="lp-price">₹९९९</div>
+        <p>ई-बुक + व्हिडिओ मास्टरक्लास</p>
+        <button class="price-button">निवडा</button>
+      </div>
+      <div class="price-card">
+        <h3>प्लॅटिनम</h3>
+        <div class="price">₹४,९९९</div>
+        <p>१:१ कोचिंग सत्र</p>
+        <button class="price-button">निवडा</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="cta-footer">
+  <div class="container">
+    <p>&copy; 2024 प्रीतम जगताप. सर्व हक्क सुरक्षित.</p>
+    <a href="#pricing" class="cta-button">आजच आपली प्रत मिळवा</a>
+  </div>
+</footer>
+    <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+
+// Quantum particle effect simulation (simplified console log)
+console.log("Quantum Engine Initialized...");
+    </script>
+</body>
+</html>
